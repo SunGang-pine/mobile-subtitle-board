@@ -1,0 +1,19 @@
+{
+  "name": "手机字幕牌",
+  "short_name": "字幕牌",
+  "description": "把手机变成可调样式、可滚动展示的字幕牌。",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#050505",
+  "theme_color": "#050505",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
